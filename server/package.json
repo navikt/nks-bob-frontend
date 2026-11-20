@@ -5,13 +5,13 @@
   "type": "module",
   "main": "src/server.ts",
   "dependencies": {
-    "@navikt/oasis": "4.2.2",
+    "@navikt/oasis": "4.2.3",
     "@prometheus-io/client": "^0.16.1",
     "body-parser": "^2.4.0",
     "compression": "^1.8.2",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "http-proxy-middleware": "4.2.1",
+    "http-proxy-middleware": "4.2.2",
     "http-terminator": "3.2.0",
     "mustache": "^4.2.0",
     "node-ts-cache": "^4.4.0",
@@ -26,11 +26,11 @@
   "devDependencies": {
     "@swc/cli": "^0.8.2",
     "@swc/core": "^1.16.22",
-    "@types/body-parser": "^1.19.6",
+    "@types/body-parser": "^2.2.0",
     "@types/compression": "^1.8.1",
     "@types/express": "^5.0.6",
     "@types/mustache": "^4.2.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
