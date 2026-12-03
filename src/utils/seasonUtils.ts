@@ -65,12 +65,7 @@ export const SEASONS: Season[] = [
   {
     name: "christmas",
     hasDarkVariant: true,
-    isActive: (date) => {
-      const month = date.getMonth() // 0-indexed
-      const day = date.getDate()
-      // Dec 20 – Dec 31
-      return month === 11 && day >= 20
-    },
+    isActive: (date) => date.getMonth() === 11,
   },
   {
     name: "easter",
