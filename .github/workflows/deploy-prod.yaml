@@ -59,7 +59,7 @@ jobs:
           identity_provider: ${{ secrets.NAIS_WORKLOAD_IDENTITY_PROVIDER }}
 
       - id: upload
-        uses: nais/deploy/actions/cdn-upload/v2@6fe576e10c7a325643bad96566bd6cb180a2f782 # v2
+        uses: nais/deploy/actions/cdn-upload/v2@92b98b553310e3c9b581006f6c5fa969efd3d3e0 # v2
         with:
           team: nks-aiautomatisering
           source: ./dist/
