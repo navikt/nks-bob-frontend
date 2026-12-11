@@ -3,13 +3,14 @@ import { BodyLong, BodyShort, Button, Heading, HStack, Loader, Skeleton, Tag, VS
 import React, { memo, useCallback, useMemo, useState } from "react"
 import Markdown from "react-markdown"
 import rehypeRaw from "rehype-raw"
-import { BobRoboHead } from "../../../../../assets/illustrations/BobRoboHead.tsx"
+import { BobRoboHead, BobSantaHead } from "../../../../../assets/illustrations/BobRoboHead.tsx"
 import { Message, NewMessage } from "../../../../../types/Message.ts"
 import analytics from "../../../../../utils/analytics.ts"
 import { AppMarkdown } from "../../../../../utils/AppMarkdown.tsx"
 import { copyMarkedBobAnswerHandler } from "../../../../../utils/copyBobAnswerHandler.ts"
 import { hoverComponents } from "../../../../../utils/hoverComponents.tsx"
 import { md } from "../../../../../utils/markdown.ts"
+import { getCurrentSeason } from "../../../../../utils/seasonUtils.ts"
 import { FollowUpQuestions } from "../../../followupquestions/FollowUpQuestions.tsx"
 import BobSuggests from "../../suggestions/BobSuggests.tsx"
 import { NoSourcesNeeded, ShowAllSourcesToggle } from "../sources/ShowAllSources.tsx"
@@ -28,6 +29,8 @@ interface BobAnswerBubbleProps {
 // Stable components object for hoverComponents — features never change, so we
 // can create this once per module load rather than on every render of MessageContent.
 const stableHoverComponents = hoverComponents(["ask bob", "copy"])
+
+const SeasonalBobHead = () => (getCurrentSeason()?.name === "christmas" ? <BobSantaHead /> : <BobRoboHead />)
 
 interface CitationSpanProps extends React.HTMLAttributes<HTMLSpanElement> {
   "data-citation"?: string
@@ -97,7 +100,7 @@ export const BobAnswerBubble = memo(
           width='full'
         >
           <div className='pt-1'>
-            <BobRoboHead />
+            <SeasonalBobHead />
           </div>
           <div className='flex w-full flex-col pt-3'>
             <div className={`overflow-wrap mb-2 flex w-full ${isHighlighted ? "bg-ax-bg-brand-beige-soft p-2" : ""} `}>
