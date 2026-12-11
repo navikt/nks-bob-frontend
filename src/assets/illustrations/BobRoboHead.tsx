@@ -1,6 +1,7 @@
 export const BobRoboHead = () => {
   return (
     <svg
+      aria-hidden='true'
       width='30'
       height='auto'
       viewBox='0 0 46 51'
@@ -250,6 +251,7 @@ export const BobRoboHead = () => {
 export const BobSantaHead = () => {
   return (
     <svg
+      aria-hidden='true'
       width='30'
       height='auto'
       viewBox='0 0 785 838'
