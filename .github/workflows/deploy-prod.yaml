@@ -27,7 +27,7 @@ jobs:
           version: ${{ steps.versions.outputs.pnpm }}
 
       - name: Use Node.js ${{ steps.versions.outputs.nodejs }}
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ steps.versions.outputs.nodejs }}
           registry-url: 'https://npm.pkg.github.com'
@@ -59,7 +59,7 @@ jobs:
           identity_provider: ${{ secrets.NAIS_WORKLOAD_IDENTITY_PROVIDER }}
 
       - id: upload
-        uses: nais/deploy/actions/cdn-upload/v2@6fe576e10c7a325643bad96566bd6cb180a2f782 # v2
+        uses: nais/deploy/actions/cdn-upload/v2@92b98b553310e3c9b581006f6c5fa969efd3d3e0 # v2
         with:
           team: nks-aiautomatisering
           source: ./dist/
@@ -80,7 +80,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Deploy til prod-gcp
-        uses: nais/deploy/actions/deploy@6fe576e10c7a325643bad96566bd6cb180a2f782 # v2
+        uses: nais/deploy/actions/deploy@92b98b553310e3c9b581006f6c5fa969efd3d3e0 # v2
         env:
           CLUSTER: prod-gcp
           RESOURCE: .nais/prod-gcp.yaml
