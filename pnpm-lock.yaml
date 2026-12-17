@@ -24,8 +24,8 @@ importers:
         specifier: ^8.23.2
         version: 8.23.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/ds-tailwind':
-        specifier: ^8.23.2
-        version: 8.23.2
+        specifier: ^8.24.0
+        version: 8.24.0
       '@unhead/react':
         specifier: ^3.5.4
         version: 3.5.4(@oxc-project/types@0.160.0)(esbuild@0.28.2)(lightningcss@1.33.0)(react@19.3.1)(rolldown@1.3.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15))
@@ -710,7 +710,7 @@ packages:
     resolution: {integrity: sha512-rpENJsItsRplriuvuipTQDPF/JKgp2Vmp1940nCUcnN+V/++DvQ9jFUXJ1YsQoysaJF6Fl8oMSI1rNn2eVZVZA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.23.2/33564fb91d614933a702d75f70301ef0139a1885}
 
   '@navikt/ds-react@8.23.2':
-    resolution: {integrity: sha512-w0cYhoJRaBqaCN8mruQNAb6tR2bRbbCA+JhSUe0BK3Yj1xWoYVAGOo0gO9wApe30eU4q2qaq1Kons01BjbudmA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-react/8.23.2/7a0cf077cc0520434f86189286111d2c95e44555}
+    resolution: {integrity: sha512-w0cYhoJRaBqaCN8mruQNAb6tR2bRbbCA+JhSUe0BK3Yj1xWoYVAGOo0gO9wApe30eU4q2qaq1Kons01BjbudmA==}
     peerDependencies:
       '@types/react': ^17.0.30 || ^18 || ^19
       react: ^17 || ^18 || ^19
@@ -719,8 +719,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@navikt/ds-tailwind@8.23.2':
-    resolution: {integrity: sha512-WncPRTckQMH2Ls1fzaYAvHT1ocKmacVRKCrXElpvibnWSW7rbElslnx78kreKuXFTsKTDL2MptbtdPDbSuDDbA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-tailwind/8.23.2/17c7c988c9c91cb17361af1b357f58c335e6f981}
+  '@navikt/ds-tailwind@8.24.0':
+    resolution: {integrity: sha512-12QwMWi7sX6QUo1vsN/kNlbkhmcK0qYSDjsg/9uiFr8qo5d2vw3vqRMue7USlci6Nb3lE+S56bBGaQE8573u/A==}
 
   '@navikt/ds-tokens@8.23.2':
     resolution: {integrity: sha512-ShgPiGRUOCyLEn0w7RpkAZJFUhZSKBDTOIhNJpRUO0zbVP0OzpFERsF2zMrcUv7Bk8DAqosxQeaXSHu+lX+Slg==, tarball: https://npm.pkg.github.com/download/@navikt/ds-tokens/8.23.2/f81e8ca281eeb12b0ed253fb5b7ddd1683a902b5}
@@ -3757,7 +3757,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@navikt/ds-tailwind@8.23.2': {}
+  '@navikt/ds-tailwind@8.24.0': {}
 
   '@navikt/ds-tokens@8.23.2': {}
 
